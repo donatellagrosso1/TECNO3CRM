@@ -13,7 +13,7 @@ export default defineConfig({
         short_name: "Tecno3",
         description: "CRM de Tecno3: clientes, ventas, recontacto y soporte.",
         lang: "es-AR",
-        theme_color: "#3730A3",
+        theme_color: "#3E56AC",
         background_color: "#EDF0F5",
         display: "standalone",
         orientation: "portrait",
