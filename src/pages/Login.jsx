@@ -45,8 +45,7 @@ export default function Login() {
     <div className="auth-wrap">
       <div className="auth-card">
         <div className="auth-brand">
-          <div className="empty-mark">T3</div>
-          <h1 className="auth-title">Tecno3 CRM</h1>
+          <img className="auth-logo" src="/logo-tecno3.png" alt="Tecno3" />
           <p className="auth-sub">{mode === "login" ? "Ingresá a tu cuenta" : "Creá tu cuenta"}</p>
         </div>
 

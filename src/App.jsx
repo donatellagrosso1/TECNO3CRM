@@ -91,11 +91,7 @@ function Shell() {
     <div className="app">
       <aside className="sidebar">
         <div className="brand">
-          <div className="brand-mark">T3</div>
-          <div>
-            <div className="brand-name">Tecno3</div>
-            <div className="brand-sub">CRM</div>
-          </div>
+          <img className="brand-logo" src="/logo-tecno3.png" alt="Tecno3" />
         </div>
         <nav className="side-nav">
           {navItems.map((n) => (
